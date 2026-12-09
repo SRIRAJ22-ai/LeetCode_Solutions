@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [MARBLECOLL](./CodeChef/Unknown/MARBLECOLL) - *Unknown*
 - [MUSEUMTICKET](./CodeChef/Unknown/MUSEUMTICKET) - *Unknown*
 - [EXKEYPAD](./CodeChef/Unknown/EXKEYPAD) - *Unknown*
 - [EXQUIZ](./CodeChef/Unknown/EXQUIZ) - *Unknown*
