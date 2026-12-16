@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [BADGEMAX](./CodeChef/Unknown/BADGEMAX) - *Unknown*
 - [COMEBACKS](./CodeChef/Unknown/COMEBACKS) - *Unknown*
 - [CAKEQUEUE](./CodeChef/Unknown/CAKEQUEUE) - *Unknown*
 - [MARBLECOLL](./CodeChef/Unknown/MARBLECOLL) - *Unknown*
