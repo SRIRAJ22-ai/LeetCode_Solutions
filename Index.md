@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [WHIPLASH](./CodeChef/Unknown/WHIPLASH) - *Unknown*
 - [BADGEMAX](./CodeChef/Unknown/BADGEMAX) - *Unknown*
 - [COMEBACKS](./CodeChef/Unknown/COMEBACKS) - *Unknown*
 - [CAKEQUEUE](./CodeChef/Unknown/CAKEQUEUE) - *Unknown*
