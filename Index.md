@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [COMEBACKS](./CodeChef/Unknown/COMEBACKS) - *Unknown*
 - [CAKEQUEUE](./CodeChef/Unknown/CAKEQUEUE) - *Unknown*
 - [MARBLECOLL](./CodeChef/Unknown/MARBLECOLL) - *Unknown*
 - [MUSEUMTICKET](./CodeChef/Unknown/MUSEUMTICKET) - *Unknown*
