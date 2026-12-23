@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [BROKENKEYS](./CodeChef/Unknown/BROKENKEYS) - *Unknown*
 - [SUMOFDIST](./CodeChef/Unknown/SUMOFDIST) - *Unknown*
 - [SHOOTSTREAK](./CodeChef/Unknown/SHOOTSTREAK) - *Unknown*
 - [WHIPLASH](./CodeChef/Unknown/WHIPLASH) - *Unknown*
