@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [BONUSQ](./CodeChef/Unknown/BONUSQ) - *Unknown*
 - [DBLSCAN](./CodeChef/Unknown/DBLSCAN) - *Unknown*
 - [SHORTYR](./CodeChef/Unknown/SHORTYR) - *Unknown*
 - [BROKENKEYS](./CodeChef/Unknown/BROKENKEYS) - *Unknown*
